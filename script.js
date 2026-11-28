@@ -63,3 +63,18 @@ thumbnails.forEach((thumb, index) => {
         showSlide(index);
     });
 });
+const glitchLogo = document.getElementById("glitchLogo");
+
+if (glitchLogo) {
+    glitchLogo.addEventListener("click", function(event) {
+        event.preventDefault();
+
+        if (glitchLogo.classList.contains("active")) return;
+
+        glitchLogo.classList.add("active");
+
+        setTimeout(() => {
+            glitchLogo.classList.remove("active");
+        }, 850);
+    });
+}
